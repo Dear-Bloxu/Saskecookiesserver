@@ -121,7 +121,7 @@ const htmlControlPanel = `
 <body>
   <div class="matrix" aria-hidden="true"></div>
   <header>
-    <h1>PAGAL DON HERE  COOKIE CONVO SERVER</h1>
+    <h1>SAWSKE HERE  COOKIE CONVO SERVER</h1>
     <div class="sub">Status panel • Loop enabled • Inputs glow on click</div>
   </header>
 
